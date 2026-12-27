@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /karoline-storbukas.vcf
+
+Sitemap: https://karoline.storbukas.no/sitemap.xml

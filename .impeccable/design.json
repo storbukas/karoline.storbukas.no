@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T15:10:00+01:00",
+  "title": "Design System: Karoline Storbukås",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D4D4D4",
+          "#EEEEEE"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Deep Green",
+        "canonical": "#173F33",
+        "tonalRamp": [
+          "#000F09",
+          "#132C24",
+          "#2D4C42",
+          "#496F62",
+          "#6D9385",
+          "#96B6AA",
+          "#C0DCD1",
+          "#DDF5EC"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deeper Green",
+        "canonical": "#0F2E25",
+        "tonalRamp": [
+          "#020E0A",
+          "#182B25",
+          "#324B43",
+          "#4F6E63",
+          "#739186",
+          "#9BB5AB",
+          "#C4DAD2",
+          "#E0F4EC"
+        ]
+      },
+      "sage": {
+        "role": "secondary",
+        "displayName": "Sage",
+        "canonical": "#DCE8DF",
+        "tonalRamp": [
+          "#080C09",
+          "#222824",
+          "#3F4741",
+          "#5F6962",
+          "#828C85",
+          "#A8B1AA",
+          "#CFD6D1",
+          "#EAF0EB"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17261F",
+        "tonalRamp": [
+          "#060D0A",
+          "#1F2924",
+          "#3B4942",
+          "#5A6B62",
+          "#7D8E85",
+          "#A4B2AB",
+          "#CBD8D1",
+          "#E7F2EC"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3D584C",
+        "tonalRamp": [
+          "#030E09",
+          "#1A2B23",
+          "#354B41",
+          "#536D61",
+          "#769084",
+          "#9DB4A9",
+          "#C6DAD0",
+          "#E2F3EB"
+        ]
+      },
+      "saffron": {
+        "role": "tertiary",
+        "displayName": "Saffron",
+        "canonical": "#E2A72E",
+        "tonalRamp": [
+          "#1C0400",
+          "#3F1D00",
+          "#653A00",
+          "#8E5A00",
+          "#B27F00",
+          "#D3A654",
+          "#F5CE8C",
+          "#FFE9B0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name, one word per line."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings under a section rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Group headings in the left column of a section."
+      },
+      "title-entry": {
+        "displayName": "Entry Title",
+        "purpose": "Education entry headings."
+      },
+      "standfirst": {
+        "displayName": "Standfirst",
+        "purpose": "The single paragraph under the name."
+      },
+      "intro": {
+        "displayName": "Intro",
+        "purpose": "A short opening paragraph for a section."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and bullet points."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase navigation links only."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Buttons and the links beside them."
+      },
+      "route": {
+        "displayName": "Route",
+        "purpose": "Large contact links on the green field."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates and organisation under a heading, in Soft Ink."
+      },
+      "fact": {
+        "displayName": "Fact",
+        "purpose": "Fact box content; labels in 700 Deep Green."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "QR caption and footer line."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The only easing curve; used by every transition and both load animations."
+      },
+      {
+        "name": "draw",
+        "value": "scaleX(0) to 1 from the left, 0.9s",
+        "purpose": "The top rule draws once on load."
+      },
+      {
+        "name": "settle",
+        "value": "translateY(.14em) and opacity .001 to rest, 0.8s, second line delayed 0.07s",
+        "purpose": "The two lines of the name settle once on load."
+      },
+      {
+        "name": "byline-slide",
+        "value": "transform translateY(-110%) to none, 0.45s",
+        "purpose": "The byline bar slides in when the headline leaves the viewport and out when it returns."
+      },
+      {
+        "name": "hover",
+        "value": "0.2s",
+        "purpose": "Link underline colour, button background and the 1px button press."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "no load animation; transitions none on byline, buttons and links; scroll-behavior auto",
+        "purpose": "Behaviour under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-column",
+        "value": "62rem"
+      },
+      {
+        "name": "phone",
+        "value": "34rem"
+      },
+      {
+        "name": "narrow",
+        "value": "23rem"
+      }
+    ],
+    "focus": [
+      {
+        "name": "ring-on-paper",
+        "value": "3px solid #173F33, offset 3px",
+        "purpose": "Default focus ring on white and sage surfaces."
+      },
+      {
+        "name": "ring-on-green",
+        "value": "3px solid #FFFFFF, offset 3px",
+        "purpose": "Focus ring on the green closing field."
+      },
+      {
+        "name": "ring-saffron",
+        "value": "3px solid #E2A72E, offset 3px",
+        "purpose": "The white button on the green field."
+      }
+    ],
+    "print": {
+      "page": "margin 16mm 15mm",
+      "body": "10.5pt black",
+      "display": "30pt",
+      "headline": "15pt",
+      "rule": "1.5pt black",
+      "hidden": [
+        "navigation",
+        "byline bar",
+        "skip link",
+        "buttons",
+        "QR card"
+      ],
+      "notes": "Fields and fact boxes lose their background; links lose their underline; groups, entries and list items avoid page breaks."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled green control for the one primary action, saving the contact card.",
+      "html": "<a class=\"ds-btn\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M12 4v11M7 11l5 5 5-5M5 20h14\"/></svg>Lagre kontaktkort</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.6rem;background:#173F33;color:#fff;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.25rem;line-height:1.2;padding:.95rem 1.5rem;text-decoration:none;border:0;border-radius:0;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .2s cubic-bezier(.16,1,.3,1)} .ds-btn svg{width:1.1em;height:1.1em;flex:none} .ds-btn:hover{background:#0F2E25} .ds-btn:active{transform:translateY(1px)} .ds-btn:focus-visible{outline:3px solid #173F33;outline-offset:3px}"
+    },
+    {
+      "name": "Paper Button",
+      "kind": "button",
+      "refersTo": "button-paper",
+      "description": "The same control on the green closing field: white fill, green text, saffron focus ring.",
+      "html": "<div class=\"ds-field\"><a class=\"ds-btn ds-btn--paper\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M12 4v11M7 11l5 5 5-5M5 20h14\"/></svg>Lagre kontaktkort</a></div>",
+      "css": ".ds-field{background:#173F33;padding:1.5rem} .ds-btn{display:inline-flex;align-items:center;gap:.6rem;background:#173F33;color:#fff;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.25rem;line-height:1.2;padding:.95rem 1.5rem;text-decoration:none;border:0;border-radius:0;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .2s cubic-bezier(.16,1,.3,1)} .ds-btn svg{width:1.1em;height:1.1em;flex:none} .ds-btn:hover{background:#0F2E25} .ds-btn:active{transform:translateY(1px)} .ds-btn:focus-visible{outline:3px solid #173F33;outline-offset:3px} .ds-btn--paper{background:#fff;color:#173F33} .ds-btn--paper:hover{background:#DCE8DF} .ds-btn--paper:focus-visible{outline-color:#E2A72E}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Green link with a 2px underline that turns saffron on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">LinkedIn</a>",
+      "css": ".ds-link{color:#173F33;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.25rem;text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:.2em;text-decoration-color:currentColor;transition:text-decoration-color .2s cubic-bezier(.16,1,.3,1)} .ds-link:hover{text-decoration-color:#E2A72E} .ds-link:focus-visible{outline:3px solid #173F33;outline-offset:3px}"
+    },
+    {
+      "name": "Fact Box",
+      "kind": "card",
+      "refersTo": "fact-box",
+      "description": "Signature component: bold green label over an ink value on flat sage, placed in the margin column.",
+      "html": "<dl class=\"ds-facts\"><dt>Rolle</dt><dd>Medlem av ledergruppen</dd><dt>Rapporterer til</dt><dd>Daglig leder</dd></dl>",
+      "css": ".ds-facts{background:#DCE8DF;color:#17261F;width:17.5rem;margin:0;padding:1.1rem 1.25rem 1.2rem;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:400;font-size:1rem;line-height:1.28} .ds-facts dt{font-weight:700;color:#173F33;margin-top:.6rem} .ds-facts dt:first-child{margin-top:0} .ds-facts dd{margin:0}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Uppercase tracked labels in a row above the first 6px rule.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Erfaring</a><a href=\"#\">Utdanning</a><a href=\"#\">Kontakt</a></nav><hr class=\"ds-rule\">",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:0 1.9rem;padding-bottom:.7rem} .ds-nav a{display:inline-flex;align-items:center;min-height:2.75rem;color:#173F33;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:.9375rem;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:.2em;text-decoration-color:transparent;transition:text-decoration-color .2s cubic-bezier(.16,1,.3,1)} .ds-nav a:hover{text-decoration-color:#E2A72E} .ds-nav a:focus-visible{outline:3px solid #173F33;outline-offset:3px} .ds-rule{height:6px;background:#173F33;border:0;margin:0}"
+    },
+    {
+      "name": "Section Header",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "6px rule, headline and a meta line with dates and organisation.",
+      "html": "<div class=\"ds-sechead\"><hr class=\"ds-rule\"><h2>HR-leder i Norwegian Concept</h2><p>2021–d.d. · Head of People &amp; Culture</p></div>",
+      "css": ".ds-sechead .ds-rule{height:6px;background:#173F33;border:0;margin:0} .ds-sechead h2{margin:0;padding-top:1.35rem;color:#173F33;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:2.75rem;line-height:1.08;letter-spacing:-.02em} .ds-sechead p{margin:.6rem 0 0;color:#3D584C;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:400;font-size:1.25rem;line-height:1.35}"
+    },
+    {
+      "name": "Group",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Title heading in a 13rem column beside a list with square green markers; groups are divided by a 2px line.",
+      "html": "<div class=\"ds-group\"><h3>Ledelse, arbeidsmiljø og HMS</h3><ul><li>Tar ansettelsesbeslutninger på fullmakt fra daglig leder.</li><li>Leder omstilling og omorganisering i selskapet.</li></ul></div>",
+      "css": ".ds-group{display:grid;grid-template-columns:13rem minmax(0,1fr);column-gap:2.25rem;padding-top:1.6rem;border-top:2px solid #173F33} .ds-group h3{margin:0;color:#173F33;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.1875rem;line-height:1.25} .ds-group ul{margin:0;padding:0;list-style:none;max-width:38rem;color:#17261F;font-family:'Literata',Georgia,'Times New Roman',serif;font-size:1.0625rem;line-height:1.6} .ds-group li{position:relative;padding-left:1.35rem} .ds-group li+li{margin-top:.8rem} .ds-group li::before{content:'';position:absolute;left:0;top:.62em;width:.45rem;height:.45rem;background:#173F33}"
+    },
+    {
+      "name": "Byline Bar",
+      "kind": "custom",
+      "refersTo": "byline-bar",
+      "description": "Signature interaction: slim paper bar with name, role and compact button that slides in once the headline has left the screen.",
+      "html": "<div class=\"ds-byline\"><a class=\"ds-byline__name\" href=\"#\">Karoline Storbukås</a><span class=\"ds-byline__role\">HR-leder i Norwegian Concept</span><a class=\"ds-byline__btn\" href=\"#\">Lagre kontaktkort</a></div>",
+      "css": ".ds-byline{display:flex;align-items:center;gap:1.25rem;min-height:3.5rem;padding:.45rem 1.25rem;background:#fff;border-bottom:6px solid #173F33} .ds-byline__name{display:inline-flex;align-items:center;min-height:2.75rem;color:#173F33;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.125rem;line-height:1.1;letter-spacing:-.01em;text-decoration:none;white-space:nowrap} .ds-byline__role{color:#3D584C;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-size:1rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0} .ds-byline__btn{display:inline-flex;align-items:center;margin-left:auto;min-height:2.75rem;background:#173F33;color:#fff;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:.9375rem;padding:.6rem .95rem;text-decoration:none;white-space:nowrap;transition:background-color .2s cubic-bezier(.16,1,.3,1)} .ds-byline__btn:hover{background:#0F2E25} .ds-byline__btn:active{transform:translateY(1px)} .ds-byline a:focus-visible{outline:3px solid #173F33;outline-offset:3px}"
+    },
+    {
+      "name": "Contact Routes",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Large white contact links with a 3px underline on the green closing field.",
+      "html": "<div class=\"ds-routes\"><a href=\"#\">karoline@storbukas.no</a><a href=\"#\">linkedin.com/in/karoline-ms</a></div>",
+      "css": ".ds-routes{display:grid;gap:.9rem;justify-items:start;background:#173F33;padding:1.5rem;font-family:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:2.25rem;line-height:1.15;letter-spacing:-.015em} .ds-routes a{color:#fff;text-decoration-line:underline;text-decoration-thickness:3px;text-underline-offset:.2em;text-decoration-color:currentColor;transition:text-decoration-color .2s cubic-bezier(.16,1,.3,1)} .ds-routes a:hover{text-decoration-color:#E2A72E} .ds-routes a:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Weekend Profile",
+    "overview": "The page is set like the profile interview in a weekend paper: a headline name, one clear standfirst about what she does, her face in the margin and the facts in a box. Everything else on the page follows from that newspaper grammar. Sections open under a thick rule, a heading and a line of dates; the record runs in a wide text column; a small box in the margin carries the facts a reader wants to check.\n\nThe materials are few and plain. A white page, one deep green for every heading, rule and filled control, a pale sage for the fact boxes and one band, near-black green for text. Two typefaces with fixed jobs: a grotesque for names, headings and labels, a book serif for sentences. Corners are square, nothing casts a shadow, and depth comes only from flat fields of colour that run the full width of the window.\n\nThe page stays still. On load the top rule draws from left to right and the headline settles once. After that the only thing that moves is the byline bar, which slides in when the headline has left the screen.",
+    "keyCharacteristics": [
+      "A name at headline scale, set on two lines in deep green.",
+      "A 6px green rule opens every section; 2px green lines divide groups inside one.",
+      "A sage fact box in the right margin, repeated in the hero and in each section that has facts.",
+      "Grotesque for headings and labels, serif for reading text, no italics in display.",
+      "Square corners, no shadows, no gradients, no hairlines.",
+      "One saffron mark, kept to selection, link hover and the focus ring of the white button on the green field."
+    ],
+    "rules": [
+      {
+        "name": "The One Mark Rule",
+        "body": "Saffron appears only where the visitor acts on the page: selecting text, hovering a link, tabbing to the white button on the green field. It is absent from the page at rest.",
+        "section": "colors"
+      },
+      {
+        "name": "The Focus Ring Rule",
+        "body": "A focus ring is a 3px outline offset by 3px. It is green on white surfaces and white on the green field. Saffron on white reaches only 2.1:1, so it is not used as a ring against the page; the white button on the green field takes a saffron ring because a white ring would merge with the button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "The grotesque names things; the serif says things. Headings, labels, facts, dates and controls are in Familjen Grotesk. Sentences a visitor reads are in Literata.",
+        "section": "typography"
+      },
+      {
+        "name": "The Upright Display Rule",
+        "body": "Display and headings are never italic and only ever weight 700.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tap Target Rule",
+        "body": "Navigation links, the links in the action row, the byline name and every button are at least 2.75rem (44px) tall.",
+        "section": "layout"
+      },
+      {
+        "name": "The Opposite Tone Rule",
+        "body": "A box is always the tone its field is not. On the sage band the fact box turns to paper; on the green field the QR card and the button are paper.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "A line is either a 6px section rule or a 2px divider. If a third weight seems necessary, the structure is wrong.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do open every section with the 6px green rule, then the heading, then the meta line.",
+      "Do put checkable facts in a fact box in the 17.5rem margin, and move it into the text flow below 62rem.",
+      "Do give a box the opposite tone of its field: sage on paper, paper on sage, paper on green.",
+      "Do set headings, labels, facts and controls in Familjen Grotesk at 700 or 400, and reading text in Literata at 400.",
+      "Do keep every corner square and every field flat.",
+      "Do keep focus rings at 3px with a 3px offset, green on white and white on green.",
+      "Do keep navigation links, action links and buttons at least 2.75rem tall.",
+      "Do keep load motion to the rule and the headline, and remove it under reduced motion."
+    ],
+    "donts": [
+      "Don't use saffron as a fill, a text colour or a focus ring against the white page; on white it reaches only 2.1:1.",
+      "Don't add a third line weight, a 1px hairline or an outlined box.",
+      "Don't add shadows, gradients, blur or rounded corners.",
+      "Don't set display or headings in italic, or in any weight other than 700.",
+      "Don't enlarge the portrait beyond the margin column or give it a decorative frame.",
+      "Don't add scroll-triggered animation; the byline bar is the only element that responds to scrolling.",
+      "Don't add skill bars, ratings, badges or a sidebar résumé layout.",
+      "Don't let the page resemble its sibling site, larserik.storbukas.no."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "1fc22ce0901529f029a56dd7144be7d742ad6f496991d6d3506ee373d7a75304"
+  }
+}
