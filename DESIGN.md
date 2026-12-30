@@ -196,7 +196,7 @@ A white page and a single family of greens, with one warm mark that almost never
 ### Hierarchy
 - **Display** (700, `clamp(3.4rem, 10.4vw, 9.375rem)`, line-height 0.9, tracking -0.04em): the name, one word per line. Below 62rem the middle value becomes 19vw with a ceiling of 8.5rem so the name still fills the column.
 - **Headline** (700, `clamp(1.75rem, 3.05vw, 2.75rem)`, 1.08, -0.02em, balanced wrap): section headings, directly under a section rule.
-- **Title** (700, 1.1875rem, 1.25): the group heading in the left column of a section. Education entries use a larger variant (`clamp(1.25rem, 1.9vw, 1.5rem)`, 1.2).
+- **Title** (700, 1.1875rem, 1.25): the group heading in the left column of a section. Education entries use a larger variant (`clamp(1.25rem, 1.9vw, 1.5rem)`, 1.2). An entry holds a heading, a meta line and either a short paragraph or a bullet list (used for publications). A section may also consist of the intro alone, for a role that needs one paragraph and no groups.
 - **Standfirst** (serif 400, `clamp(1.25rem, 1.95vw, 1.75rem)`, 1.38, max 34em): the single paragraph under the name.
 - **Intro** (serif 400, `clamp(1.125rem, 1.5vw, 1.3125rem)`, 1.5, max 34em): a short opening paragraph for a section, used where the heading needs a sentence of context.
 - **Body** (serif 400, 1.0625rem, 1.6, bullet column max 38rem): running text and bullet points.

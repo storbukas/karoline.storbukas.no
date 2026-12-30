@@ -84,7 +84,8 @@ h1 span{display:block}
 .entries{display:grid;gap:2.2rem;max-width:44rem}
 .entry h3{font:700 clamp(1.25rem,1.9vw,1.5rem)/1.2 var(--sans);color:var(--green)}
 .entry__meta{font:400 1.0625rem/1.35 var(--sans);color:var(--ink-soft);margin-top:.3rem}
-.entry p + p{margin-top:.6rem}
+.entry p + p,.entry .points{margin-top:.6rem}
+.intro--last{margin-bottom:0}
 .entry p:last-child:not(.entry__meta){max-width:38rem}
 
 /* Closing field */

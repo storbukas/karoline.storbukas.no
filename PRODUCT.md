@@ -59,9 +59,9 @@ Open decisions:
 
 ## Evidence on Hand
 
-- Her CV, December 2026 (private): profile, current role with three areas of responsibility, the para-sport role at Norges idrettsforbund (2020 to 2021) and the project «Åpen hall», education, voluntary roles and an award, languages and tools.
+- Her CV, December 2026 (private): profile, current role with three areas of responsibility, the para-sport role at Norges idrettsforbund (2020 to 2021) and the project «Åpen hall», part-time work for Kristiansand kommune alongside school and studies (2011 to 2018), education, voluntary roles, two publications, languages and tools.
 - Education: master's in political science and management, specialising in organisation and leadership, Universitetet i Agder (2016 to 2018), with a thesis on the scheme Aktiv på dagtid; bachelor's in work and organisational psychology, Universitetet i Bergen (2012 to 2015).
-- «Åpen hall» was funded with 800,000 kroner from Stiftelsen Dam. This figure is public and may be shown.
+- «Åpen hall» was funded with 700,000 kroner from Stiftelsen Dam. This figure is public and may be shown.
 - LinkedIn: linkedin.com/in/karoline-ms/
 - Portrait: `img/karoline-storbukas-960.jpg` and smaller sizes, cropped from a photo supplied by the family.
 
